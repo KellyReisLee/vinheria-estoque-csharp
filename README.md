@@ -19,3 +19,8 @@ com Entity Framework Core e SQLite (banco local em arquivo).
 dotnet run -- demo   # executa todo o CRUD automaticamente
 dotnet run           # menu interativo
 ```
+
+## Módulo relacionado
+
+O mesmo estoque também foi implementado como app Android (Kotlin + Room):
+[vinheria-estoque-android](https://github.com/KellyReisLee/vinheria-estoque-android)
